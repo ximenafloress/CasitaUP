@@ -27,8 +27,6 @@
   <em>Figura 1: Vista general de CasitaUP, robot auto-balancín con chasis de MDF cortado con láser inspirado en la película "Up".</em>
 </p>
 
-*(Nota: Sube una foto de tu robot a la carpeta `Audiovisual` con el nombre `prototipo.jpg` para que se vea aquí automáticamente).*
-
 ---
 
 ## 📑 Índice
@@ -53,6 +51,7 @@ Este repositorio contiene toda la documentación y archivos del proyecto, organi
 | :--- | :--- |
 | 📐 [CAD](./CAD) | **Modelos y Planos:** Modelos 3D utilizados para el diseño mecánico y distribución de componentes en dos niveles. |
 | 💻 [Código](./Código) | **Firmware y Lógica:** Código del proyecto (`.ino`), controlador PID y rutinas de protección por ángulo límite. |
+| 📦 [BOM](./BOM)   |**Lista de Componentes y Materiales (BOM):** Documento con la lista simple de componentes electrónicos y materiales de fabricación utilizados en el ensamble. |
 | 🎥 [Audiovisual](./Audiovisual) | **Evidencia Experimental:** Registros multimedia. |
 
 ---
