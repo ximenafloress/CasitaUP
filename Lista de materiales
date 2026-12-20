@@ -1,0 +1,27 @@
+# 📦 Lista de Componentes y Materiales (BOM)
+
+En este apartado se resume el hardware, los módulos electrónicos y los elementos mecánicos/estructurales utilizados para armar el robot auto-balancín "Equili-beat", integrando su etapa de control con el chasis temático.
+
+### ⚡ Electrónica y Actuadores
+| Cantidad | Componente | Función en el Sistema |
+| :---: | :--- | :--- |
+| **1** | **Arduino UNO** | Microcontrolador principal encargado de ejecutar el algoritmo de control PID. |
+| **1** | **Sensor MPU6050** | Unidad de medición inercial (acelerómetro y giroscopio) para obtener el ángulo de inclinación. |
+| **1** | **Driver L298N** | Módulo puente H para la etapa de potencia y el control de sentido y velocidad de los motores. |
+| **2** | **Motores DC (6V)** | Actuadores encargados de la tracción y movimiento del robot. |
+| **2** | **Baterías de Litio** | Fuente de alimentación principal para el sistema. |
+| **1** | **Interruptor** | Permite encender y apagar el circuito general. |
+| **Varios** | **Cables Jumpers** | Cableado para interconexión de señal y alimentación (Macho-Macho, Hembra-Hembra y Macho-Hembra). |
+
+### 🛠️ Estructura y Hardware Mecánico
+| Cantidad | Material / Pieza | Descripción de Manufactura y Uso |
+| :---: | :--- | :--- |
+| **2** | **Ruedas** | Ruedas de fricción acopladas directamente a los ejes de los motores DC. |
+| **Varios** | **Tornillos / pernos M3** | Fijación mecánica para asegurar las placas, motores y la estructura. |
+| **Varios** | **Topes / anillos de acrílico** | Elementos de separación y protección para evitar daños en los componentes al apretar o durante el uso. |
+| **-** | **Masking Tape** | Sujeción rápida para el techo. |
+| **Varios** | **Piezas de MDF** | Estructura de la casita de *Up*, fabricada mediante corte láser. |
+| **-** | **Cartón reciclado (caja de cereal)** | Material utilizado para conformar el techo de la estructura. |
+| **Varios** | **Palos de maqueta** | Incorporados como topes de seguridad para evitar que el robot caiga por completo. |
+| **-** | **Pintura** | Acabado estético exterior de la casita. |
+| **-** | **Bombitas de agua** | Decoración con fines estéticos. |
